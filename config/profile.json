@@ -1,0 +1,114 @@
+{
+  "_instructions": "This is your single source of truth. Gemini answers application questions and writes outreach STRICTLY from this file and never invents data. Fill in the fields marked TODO (CTC, notice period) before your first real apply run.",
+
+  "name": "Saksham Gupta",
+  "email": "guptasaksham82@gmail.com",
+  "phone": "+91-7428684010",
+  "links": {
+    "linkedin": "",
+    "github": "",
+    "leetcode": "",
+    "portfolio": ""
+  },
+
+  "currentTitle": "Software Engineer (Frontend)",
+  "currentCompany": "Granite River Labs Technology Pvt. Ltd.",
+  "currentLocation": "Bangalore, India",
+  "totalExperienceYears": 2.5,
+
+  "experienceBySkill": {
+    "react": 2.5,
+    "typescript": 2.5,
+    "javascript": 2.5,
+    "redux": 2,
+    "nodejs": 2,
+    "electron": 1.5
+  },
+
+  "compensation": {
+    "currentCtcLpa": "TODO",
+    "expectedCtcLpa": "TODO",
+    "noticePeriod": "TODO",
+    "noticePeriodNegotiable": true
+  },
+
+  "preferences": {
+    "openToRelocate": true,
+    "workAuthorization": "Indian citizen, authorized to work in India",
+    "preferredLocations": ["Bangalore", "Gurgaon", "Noida", "Delhi NCR", "Remote"],
+    "preferredWorkModes": ["Hybrid", "Remote", "On-site"],
+    "minExperienceYears": 2,
+    "maxExperienceYears": 5
+  },
+
+  "targetRoles": [
+    "Frontend Developer",
+    "React Developer",
+    "Frontend Engineer",
+    "Software Engineer Frontend",
+    "UI Engineer",
+    "SDE 1",
+    "SDE 2"
+  ],
+
+  "targetCompanyTypes": ["Startups", "Mid-size Product Teams"],
+
+  "searchTerms": [
+    "Frontend Developer",
+    "React Developer",
+    "Frontend Engineer",
+    "UI Developer",
+    "SDE Frontend"
+  ],
+
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "C++"],
+    "frontend": ["React", "Next.js", "Redux Toolkit", "MobX", "Material-UI", "Tailwind CSS", "Storybook", "HTML", "CSS"],
+    "backend": ["Node.js", "Express.js", "WebSockets", "REST APIs", "MongoDB", "SQL"],
+    "testing": ["Jest", "React Testing Library", "Playwright", "Cypress"],
+    "tools": ["Git", "Vite", "Electron", "Sentry", "Lazy Loading", "Code Splitting"]
+  },
+
+  "highlights": [
+    "Reduced memory usage by 75% (2GB to 500MB) by eliminating cascading re-renders in React via memoization, scoped selectors and ref-based storage.",
+    "Architected a JSON-driven, config-driven UI platform adopted by 5 product teams, cutting delivery time from weeks to 2 days.",
+    "Built a real-time charting system handling 500+ data points/sec over 24h with 1M+ points offline via downsampling.",
+    "Built a virtualized real-time table processing 1,000+ rows/min over WebSockets with low latency.",
+    "Built an internal desktop app store (Electron) for 1,000+ users to browse, install and update company apps."
+  ],
+
+  "projects": [
+    {
+      "name": "Full Stack MERN E-Commerce Platform",
+      "description": "MERN e-commerce with Razorpay payment integration, separate seller and buyer dashboards.",
+      "stack": ["React", "Node.js", "Express.js", "MongoDB", "Razorpay"]
+    }
+  ],
+
+  "education": {
+    "degree": "B.Tech in Computer Science and Engineering",
+    "institution": "Maharshi Dayanand University (MDU), Rohtak",
+    "duration": "Aug 2019 - May 2023"
+  },
+
+  "summary": "Frontend-focused Software Engineer with 2+ years building real-time, WebSocket-driven interfaces and config-driven UI platforms in React, TypeScript and Redux. Strong on performance (memoization, virtualization, downsampling) and reusable component systems.",
+
+  "_roleFilter_help": "Title-based relevance filter applied at discovery so backend/Java/.NET/full-stack roles that only MENTION React are dropped. strictTitle=true keeps only titles with a clear frontend signal. Edit these lists to taste; remove a word from excludeAny if it's filtering too aggressively (e.g. drop 'full stack' if you want full-stack roles).",
+  "roleFilter": {
+    "strictTitle": true,
+    "includeAny": [
+      "frontend", "front end", "front-end", "fe developer",
+      "react", "reactjs", "react.js", "react native",
+      "ui developer", "ui engineer", "ui/ux", "web developer",
+      "javascript", "typescript", "next.js", "nextjs", "angular", "vue"
+    ],
+    "excludeAny": [
+      "java", "backend", "back end", "back-end", "fullstack", "full stack", "full-stack",
+      ".net", "dotnet", "python", "php", "golang", "ruby", "scala", "c++", "c#",
+      "node", "nodejs", "node.js", "spring", "devops", "sre", "sdet", "qa",
+      "tester", "android", "ios", "flutter", "data engineer", "data scientist",
+      "machine learning", "embedded", "wordpress", "salesforce", "sap",
+      "manager", "lead", "principal", "architect", "director", "intern"
+    ]
+  }
+}

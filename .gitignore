@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Playwright persistent browser sessions (contain login cookies — never commit)
+.sessions/
+playwright-report/
+test-results/
+
+# Postgres / n8n docker volumes if bind-mounted locally
+.pgdata/
+.n8n/

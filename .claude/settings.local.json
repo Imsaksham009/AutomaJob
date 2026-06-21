@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const p=require\\('./node_modules/@google/genai/package.json'\\); console.log\\('@google/genai', p.version\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/grammy/package.json'\\); console.log\\('grammy', p.version\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/playwright/package.json'\\); console.log\\('playwright', p.version\\)\")",
+      "Bash(node -e \"const g=require\\('@google/genai'\\); console.log\\('Type export present:', typeof g.Type, '| GoogleGenAI:', typeof g.GoogleGenAI\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(perl -0pi -e ' *)"
+    ]
+  }
+}

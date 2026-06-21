@@ -1,0 +1,38 @@
+{
+  "name": "Daily Summary (Telegram)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            { "field": "days", "triggerAtHour": 21, "triggerAtMinute": 0 }
+          ]
+        }
+      },
+      "id": "e5555555-5555-5555-5555-555555555555",
+      "name": "Daily at 21:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:4000/summary",
+        "options": { "timeout": 120000 }
+      },
+      "id": "f6666666-6666-6666-6666-666666666666",
+      "name": "Send Daily Summary",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Daily at 21:00": {
+      "main": [[{ "node": "Send Daily Summary", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false
+}
